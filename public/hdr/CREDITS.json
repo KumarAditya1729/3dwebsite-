@@ -1,0 +1,35 @@
+[
+	{
+		"name": "Modern Evening Street",
+		"file": "modern_evening_street_1k.hdr",
+		"source": "Poly Haven",
+		"url": "https://polyhaven.com/a/modern_evening_street",
+		"author": "Grzegorz Wronkowski",
+		"license": "CC0 1.0",
+		"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+		"attributionRequired": false,
+		"downloaded": "2026-12-17"
+	},
+	{
+		"name": "Glasshouse Interior",
+		"file": "glasshouse_interior_1k.hdr",
+		"source": "Poly Haven",
+		"url": "https://polyhaven.com/a/glasshouse_interior",
+		"author": "Dario Barresi",
+		"license": "CC0 1.0",
+		"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+		"attributionRequired": false,
+		"downloaded": "2026-12-17"
+	},
+	{
+		"name": "Kloofendal 48d Partly Cloudy (Pure Sky)",
+		"file": "kloofendal_48d_partly_cloudy_puresky_1k.hdr",
+		"source": "Poly Haven",
+		"url": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+		"author": "Greg Zaal, Jarod Guest",
+		"license": "CC0 1.0",
+		"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+		"attributionRequired": false,
+		"downloaded": "2026-12-17"
+	}
+]

@@ -1,0 +1,17 @@
+.next
+out
+.vercel
+node_modules
+*.tsbuildinfo
+
+# Exclude unused heavyweight source scans (>315 MB) so Vercel uploads stay fast and within limits
+public/models/jacaranda_tree/jacaranda_tree.bin
+public/models/jacaranda_tree/jacaranda_tree_1k.gltf
+public/models/jacaranda_tree/textures/jacaranda_tree_branches*
+public/models/jacaranda_tree/textures/jacaranda_tree_leaves*
+public/models/jacaranda_tree/textures/jacaranda_tree_trunk_arm*
+public/models/jacaranda_tree/textures/jacaranda_tree_trunk_nor*
+public/models/tree_small_02
+public/models/modular_urban_apartments_facade
+public/models/buildings
+public/models/furniture

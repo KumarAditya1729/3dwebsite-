@@ -1,0 +1,55 @@
+{
+  "entries": [
+    {
+      "path": ".agents/skills/3d-graphics"
+    },
+    {
+      "path": ".agents/skills/3d-model-loading"
+    },
+    {
+      "path": ".agents/skills/3d-walkthrough"
+    },
+    {
+      "path": ".agents/skills/architectural-copywriting"
+    },
+    {
+      "path": ".agents/skills/architectural-visualization"
+    },
+    {
+      "path": ".agents/skills/authentication"
+    },
+    {
+      "path": ".agents/skills/blender-automation"
+    },
+    {
+      "path": ".agents/skills/cinematic-camera"
+    },
+    {
+      "path": ".agents/skills/gsap-animation"
+    },
+    {
+      "path": ".agents/skills/interactive-components"
+    },
+    {
+      "path": ".agents/skills/luxury-frontend-design"
+    },
+    {
+      "path": ".agents/skills/motion-design"
+    },
+    {
+      "path": ".agents/skills/performance-optimization"
+    },
+    {
+      "path": ".agents/skills/theatre-animation"
+    },
+    {
+      "path": ".agents/skills/threejs-development"
+    },
+    {
+      "path": ".agents/skills/ui-ux-design"
+    },
+    {
+      "path": ".agents/skills/webxr-ar-vr"
+    }
+  ]
+}

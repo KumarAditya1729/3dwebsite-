@@ -1,0 +1,161 @@
+@import "tailwindcss";
+
+:root {
+  /* Architectural Palette — Quiet Luxury */
+  --stone-50: #faf8f4;   /* Warm ivory */
+  --stone-100: #f3efe8;  /* Limestone */
+  --stone-200: #eae4d9;  /* Travertine */
+  --stone-300: #d8cfc1;  /* Hairline stone rule */
+  --stone-400: #b2a796;  /* Natural stone taupe */
+  --stone-600: #6c655a;  /* Warm slate */
+  --charcoal-900: #141513; /* Deep architectural charcoal */
+  --charcoal-800: #1d1f1b; /* Soft obsidian */
+  --charcoal-700: #2b2d28; /* Elevated charcoal */
+  --bronze-500: #9a7b56; /* Muted bronze */
+  --bronze-400: #b8976f; /* Warm brushed bronze */
+  --sage-600: #4b594b;   /* Subtle olive / landscape green */
+  --sage-500: #627160;   /* Architectural foliage */
+
+  --background: var(--stone-50);
+  --foreground: var(--charcoal-900);
+  --surface: var(--stone-100);
+  --surface-elevated: var(--stone-200);
+  --border-subtle: rgba(20, 21, 19, 0.12);
+  --border-strong: rgba(20, 21, 19, 0.24);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-stone-50: var(--stone-50);
+  --color-stone-100: var(--stone-100);
+  --color-stone-200: var(--stone-200);
+  --color-stone-300: var(--stone-300);
+  --color-stone-400: var(--stone-400);
+  --color-stone-600: var(--stone-600);
+  --color-charcoal-900: var(--charcoal-900);
+  --color-charcoal-800: var(--charcoal-800);
+  --color-charcoal-700: var(--charcoal-700);
+  --color-bronze-500: var(--bronze-500);
+  --color-bronze-400: var(--bronze-400);
+  --color-sage-600: var(--sage-600);
+  --color-sage-500: var(--sage-500);
+
+  --font-display: var(--font-cormorant), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--stone-50);
+    color: var(--charcoal-900);
+  }
+
+  html:has(.convrse-shell) {
+    scroll-behavior: auto;
+    background-color: #000;
+    color: #fff;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0.72;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+::selection {
+  background-color: var(--bronze-500);
+  color: var(--stone-50);
+}
+
+/* Architectural hairline grid & rules */
+.arch-rule {
+  border-color: var(--border-subtle);
+}
+
+.arch-rule-dark {
+  border-color: rgba(250, 248, 244, 0.14);
+}
+
+/* Editorial typography utilities */
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
+
+.font-mono-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+/* Accessible focus outlines */
+:focus-visible {
+  outline: 2px solid var(--bronze-500);
+  outline-offset: 3px;
+}
+
+/* Subtle architectural blueprint grid background */
+.bg-arch-grid {
+  background-image:
+    linear-gradient(to right, rgba(20, 21, 19, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(20, 21, 19, 0.045) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.bg-arch-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(250, 248, 244, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(250, 248, 244, 0.05) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--stone-100);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--stone-400);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--stone-600);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

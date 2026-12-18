@@ -1,0 +1,68 @@
+[
+	{
+		"name": "Laminate Floor 02",
+		"file": "laminate_floor_02/laminate_floor_02_diff_1k.jpg",
+		"source": "Poly Haven",
+		"url": "https://polyhaven.com/a/laminate_floor_02",
+		"author": "Dario Barresi, Charlotte Baglioni",
+		"license": "CC0 1.0",
+		"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+		"attributionRequired": false,
+		"downloaded": "2026-12-18"
+	},
+	{
+		"name": "Herringbone Parquet",
+		"file": "herringbone_parquet/herringbone_parquet_diff_1k.jpg",
+		"source": "Poly Haven",
+		"url": "https://polyhaven.com/a/herringbone_parquet",
+		"author": "Jenelle van Heerden, Sergej Majboroda",
+		"license": "CC0 1.0",
+		"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+		"attributionRequired": false,
+		"downloaded": "2026-12-18"
+	},
+	{
+		"name": "Painted Plaster Wall",
+		"file": "painted_plaster_wall/painted_plaster_wall_diff_1k.jpg",
+		"source": "Poly Haven",
+		"url": "https://polyhaven.com/a/painted_plaster_wall",
+		"author": "Amal Kumar",
+		"license": "CC0 1.0",
+		"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+		"attributionRequired": false,
+		"downloaded": "2026-12-18"
+	},
+	{
+		"name": "Large Floor Tiles 02",
+		"file": "large_floor_tiles_02/large_floor_tiles_02_diff_1k.jpg",
+		"source": "Poly Haven",
+		"url": "https://polyhaven.com/a/large_floor_tiles_02",
+		"author": "Rob Tuytel",
+		"license": "CC0 1.0",
+		"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+		"attributionRequired": false,
+		"downloaded": "2026-12-18"
+	},
+	{
+		"name": "Velour Velvet",
+		"file": "velour_velvet/velour_velvet_anisotropy_rotation_1k.jpg",
+		"source": "Poly Haven",
+		"url": "https://polyhaven.com/a/velour_velvet",
+		"author": "colormass, Rico Cilliers",
+		"license": "CC0 1.0",
+		"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+		"attributionRequired": false,
+		"downloaded": "2026-12-18"
+	},
+	{
+		"name": "Concrete Wall 007",
+		"file": "concrete_wall_007/concrete_wall_007_diff_1k.jpg",
+		"source": "Poly Haven",
+		"url": "https://polyhaven.com/a/concrete_wall_007",
+		"author": "Dario Barresi, Rico Cilliers, Charlotte Baglioni",
+		"license": "CC0 1.0",
+		"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+		"attributionRequired": false,
+		"downloaded": "2026-12-18"
+	}
+]
